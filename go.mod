@@ -12,7 +12,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/tidwall/gjson v1.20.0
 	github.com/tidwall/sjson v1.2.5
-	github.com/tiendc/go-deepcopy v1.7.1
+	github.com/tiendc/go-deepcopy v1.7.2
 	github.com/viant/afs v1.30.1
 	github.com/viant/embedius v0.5.8-0.20261108015858-2dbb2e0a515a
 	github.com/viant/scy v0.36.0
