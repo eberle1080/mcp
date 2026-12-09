@@ -10,8 +10,8 @@ require (
 	github.com/google/uuid v1.6.0
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/stretchr/testify v1.12.1
-	github.com/tidwall/gjson v1.20.7
-	github.com/tidwall/sjson v1.2.5
+	github.com/tidwall/gjson v1.21.2
+	github.com/tidwall/sjson v1.2.12
 	github.com/tiendc/go-deepcopy v1.7.2
 	github.com/viant/afs v1.30.1
 	github.com/viant/embedius v0.5.8-0.20261108015858-2dbb2e0a515a
@@ -36,8 +36,8 @@ require (
 	github.com/lestrrat-go/option v1.0.1 // indirect
 	github.com/pkg/errors v0.9.1 // indirect
 	github.com/rogpeppe/go-internal v1.14.1 // indirect
-	github.com/tidwall/match v1.1.1 // indirect
-	github.com/tidwall/pretty v1.3.0 // indirect
+	github.com/tidwall/match v1.2.0 // indirect
+	github.com/tidwall/pretty v1.3.1 // indirect
 	github.com/viant/parsly v0.3.3 // indirect
 	github.com/viant/tagly v0.4.2-0.20261114220424-b7354b0404e2 // indirect
 	github.com/viant/toolbox v0.39.0 // indirect
