@@ -6,7 +6,7 @@ require (
 	github.com/eberle1080/gosh v0.0.0-20261126040201-a5d2a6cfd919
 	github.com/eberle1080/jsonrpc v0.0.0-20261128034539-d471a35c308a
 	github.com/eberle1080/mcp-protocol v0.0.0-20261128032603-975c6020971a
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/google/uuid v1.6.0
 	github.com/jessevdk/go-flags v1.6.1
 	github.com/stretchr/testify v1.12.1
